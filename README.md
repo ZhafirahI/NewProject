@@ -8,11 +8,11 @@
 ## Steps Completed
 1. Installed Cursor IDE 
 2. Installed and configured Claude Code and Codex extensions
-3. Created a GitHub repository for the project
-4. Cloned the repository to local machine using Git
+3. Created a public repository for the project on GitHub 
+4. Cloned the repository using Git
 5. Opened the project folder in Cursor IDE
-6. Created and edited the README.md file
-7. Committed changes and pushed to GitHub
+6. Created the README.md file
+7. Committed and pushed changes to GitHub
 
 ## Issues Encountered & Solutions
 - **Issue:** Permission error when cloning repository in Cursor  
